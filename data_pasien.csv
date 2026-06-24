@@ -1,0 +1,6 @@
+id_pasien,nama,usia,poli_tujuan,status_antrean
+PS0001,Budi Santoso,45,Poli Umum,Selesai
+PS0002,Siti Aminah,23,Poli Gigi,Dilayani
+PS0003,Rian Hidayat,7,Poli Anak,Menunggu
+PS0004,Dewi Lestari,34,Poli Umum,Menunggu
+PS0005,Eko Prasetyo,60,Poli Mata,Menunggu
